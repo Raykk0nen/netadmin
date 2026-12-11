@@ -25,4 +25,4 @@ A opção `-v` detalha o diagnóstico. Com `-o`, cada execução acrescenta uma 
 
 ## Guia e testes
 
-O [guia de execução e testes](guia-netadmin.docx) descreve as opções e reúne capturas da validação em Linux. Os testes incluem a detecção da porta TCP 631, o rastreamento com `sh -x`, o processamento de logs HTTP e cenários de falha de DNS, ausência de rota e perda de pacotes em rede isolada.
+O [guia de execução e testes em PDF](guia-netadmin.pdf) descreve as opções e reúne capturas da validação em Linux. Os testes incluem a detecção da porta TCP 631, o rastreamento com `sh -x`, o processamento de logs HTTP e cenários de falha de DNS, ausência de rota e perda de pacotes em rede isolada.
